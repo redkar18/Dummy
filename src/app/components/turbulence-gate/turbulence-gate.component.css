@@ -1,0 +1,366 @@
+/* ==========================================
+   CONTAINER
+========================================== */
+
+.identity-clearance-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  background: linear-gradient(180deg,#081221,#111d34);
+  overflow: hidden;
+}
+
+/* ==========================================
+   CARD
+========================================== */
+
+.card {
+  width: 100%;
+  max-width: 520px;
+  background: rgba(255,255,255,.08);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255,255,255,.15);
+  border-radius: 20px;
+  box-shadow: 0 25px 60px rgba(0,0,0,.45);
+  overflow: hidden;
+  animation: fadeIn .45s ease;
+}
+
+/* ==========================================
+   HEADER
+========================================== */
+
+.passport-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 18px 25px;
+  background: #1c3558;
+  color: #fff;
+}
+
+  .passport-header .icon {
+    font-size: 32px;
+  }
+
+  .passport-header h3 {
+    margin: 0;
+    font-size: 20px;
+    letter-spacing: 1px;
+  }
+
+/* ==========================================
+   ALARM HEADER
+========================================== */
+
+.alarm-header {
+  background: #b91c1c;
+  animation: headerFlash .9s infinite;
+}
+
+@keyframes headerFlash {
+
+  0% {
+    background: #991b1b;
+  }
+
+  50% {
+    background: #ef4444;
+  }
+
+  100% {
+    background: #991b1b;
+  }
+}
+
+/* ==========================================
+   BODY
+========================================== */
+
+.card-body {
+  padding: 30px;
+  color: white;
+}
+
+  .card-body h2 {
+    margin-top: 0;
+    margin-bottom: 15px;
+  }
+
+.question {
+  color: #d5d9e5;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+/* ==========================================
+   FORM
+========================================== */
+
+.birthday-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-row {
+  display: flex;
+  gap: 15px;
+}
+
+.date-input {
+  width: 120px;
+}
+
+.select-input {
+  flex: 1;
+}
+
+.styled-input {
+  padding: 14px 16px;
+  border-radius: 10px;
+  border: 1px solid #4a72ff;
+  background: #101d34;
+  color: white;
+  font-size: 16px;
+  outline: none;
+  transition: .3s;
+}
+
+  .styled-input:focus {
+    border-color: #60a5fa;
+    box-shadow: 0 0 15px rgba(96,165,250,.45);
+  }
+
+/* ==========================================
+   BUTTON
+========================================== */
+
+.check-btn {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  background: linear-gradient(90deg,#2563eb,#3b82f6);
+  transition: .25s;
+}
+
+  .check-btn:hover {
+    transform: translateY(-2px);
+  }
+
+.alarm-btn {
+  background: linear-gradient(90deg,#dc2626,#ef4444);
+  animation: pulseBtn .9s infinite;
+}
+
+@keyframes pulseBtn {
+
+  50% {
+    transform: scale(1.03);
+  }
+}
+
+/* ==========================================
+   ERROR MESSAGE
+========================================== */
+
+.alarm-text {
+  background: rgba(220,38,38,.18);
+  border-left: 5px solid #ef4444;
+  color: #fecaca;
+  padding: 18px;
+  border-radius: 8px;
+  line-height: 1.6;
+  animation: fadeIn .3s ease;
+}
+
+/* ==========================================
+   HAZARD STRIP
+========================================== */
+
+.hazard-strip {
+  padding: 14px;
+  text-align: center;
+  font-weight: bold;
+  color: #111;
+  border-radius: 8px;
+  background: repeating-linear-gradient( 45deg, #ffd000, #ffd000 15px, #111 15px, #111 30px );
+  animation: hazardBlink .75s infinite;
+}
+
+@keyframes hazardBlink {
+
+  50% {
+    opacity: .55;
+  }
+}
+
+/* ==========================================
+   SHAKE
+========================================== */
+
+.shake-card {
+  animation: shake .45s;
+}
+
+@keyframes shake {
+
+  0% {
+    transform: translateX(0);
+  }
+
+  20% {
+    transform: translateX(-8px);
+  }
+
+  40% {
+    transform: translateX(8px);
+  }
+
+  60% {
+    transform: translateX(-6px);
+  }
+
+  80% {
+    transform: translateX(6px);
+  }
+
+  100% {
+    transform: translateX(0);
+  }
+}
+
+/* ==========================================
+   CRASH SCREEN
+========================================== */
+
+.crash-card {
+  text-align: center;
+  animation: fadeIn .5s ease;
+}
+
+.falling-plane {
+  font-size: 70px;
+  margin-top: 30px;
+  animation: fallPlane 1.4s infinite;
+}
+
+@keyframes fallPlane {
+
+  0% {
+    transform: translateY(-10px) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(15px) rotate(-12deg);
+  }
+
+  100% {
+    transform: translateY(-10px) rotate(0deg);
+  }
+}
+
+.crash-title {
+  color: #ff5d5d;
+  font-size: 30px;
+  margin-top: 15px;
+}
+
+.crash-text {
+  color: #ddd;
+  line-height: 1.7;
+  padding: 0 30px;
+}
+
+.black-box-log {
+  margin: 25px;
+  padding: 18px;
+  background: #0f0f0f;
+  border-left: 6px solid red;
+  color: #81f7a5;
+  text-align: left;
+  font-family: Consolas, monospace;
+  border-radius: 8px;
+}
+
+.crash-reset-btn {
+  margin: 25px;
+  padding: 16px 28px;
+  border: none;
+  border-radius: 10px;
+  background: #2563eb;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+  .crash-reset-btn:hover {
+    transform: translateY(-2px);
+  }
+
+/* ==========================================
+   ANIMATIONS
+========================================== */
+
+@keyframes fadeIn {
+
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:650px) {
+
+  .form-row {
+    flex-direction: column;
+  }
+
+  .date-input {
+    width: 100%;
+  }
+
+  .card {
+    max-width: 100%;
+  }
+}
+.hazard-strip {
+  padding: 20px;
+  margin: 15px 0;
+  text-align: center;
+  background: #fef08a; /* Soft warning yellow instead of harsh neon */
+  border: 2px solid #ca8a04;
+  border-radius: 12px;
+  color: #713f12;
+}
+
+.warning-text {
+  font-size: 1.1rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.try-again-text {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #854d0e;
+}

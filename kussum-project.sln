@@ -1,0 +1,27 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36202.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{54A90642-561A-4BB1-A94E-469ADEE60C69}") = "kussum-project", "kussum-project.esproj", "{BAEC7DD3-2BAE-5173-89DF-C18533F448EF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BAEC7DD3-2BAE-5173-89DF-C18533F448EF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BAEC7DD3-2BAE-5173-89DF-C18533F448EF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BAEC7DD3-2BAE-5173-89DF-C18533F448EF}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{BAEC7DD3-2BAE-5173-89DF-C18533F448EF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BAEC7DD3-2BAE-5173-89DF-C18533F448EF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BAEC7DD3-2BAE-5173-89DF-C18533F448EF}.Release|Any CPU.Deploy.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {35403476-8183-493B-85DE-EB67CE555CB0}
+	EndGlobalSection
+EndGlobal

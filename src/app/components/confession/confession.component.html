@@ -1,0 +1,54 @@
+<div class="confession-container">
+  <div class="letter-card">
+
+    <!-- MESSAGE 1 -->
+    <div class="message-body" *ngIf="currentStep === 1">
+      <p class="greeting">Dearest Kussum,</p>
+      <div class="creative-message">
+        <p>I’ve been navigating lines of code...</p>
+        <p>but my radar kept pulling me toward you.</p>
+        <p>I wanted to build a small corner of the digital world</p>
+        <p>just to say: <span>I’m glad you’re here.</span></p>
+      </div>
+      <button class="btn final-btn" (click)="nextStep()">Continue the Story 📖</button>
+    </div>
+
+    <!-- MESSAGE 2 -->
+    <div class="message-body" *ngIf="currentStep === 2">
+      <p class="greeting">Beyond the Horizon</p>
+      <div class="creative-message">
+        <p>There is a unique kind of beauty in the silence at thirty-thousand feet,</p>
+        <p>where the only thing that matters is the horizon.</p>
+        <p>I’ve always admired how you turn the chaos of travel into a calm experience for others.</p>
+        <p>It’s a rare talent to carry that level of focus and kindness into a world that never stops moving.</p>
+      </div>
+      <button class="btn final-btn" (click)="nextStep()">Keep Reading ✨</button>
+    </div>
+
+    <!-- MESSAGE 3 -->
+    <div class="message-body" *ngIf="currentStep === 3">
+      <p class="greeting">The Arrival</p>
+      <div class="creative-message">
+        <p>Every flight path eventually leads somewhere new.</p>
+        <p>I built this simply as a way to share a bit of my own world—a blend of logic and curiosity—</p>
+        <p>with someone who spends their life chasing the sunrise.</p>
+        <p>We have reached the final approach; I hope this journey was as refreshing for you as it was for me to create.</p>
+      </div>
+      <button class="btn final-btn" (click)="celebrate()">Lets End This 🚀</button>
+    </div>
+
+    <div class="message-body" *ngIf="currentStep === 4">
+      <p class="greeting">Thank You, Kussum</p>
+      <div class="creative-message">
+        <p>I truly appreciate you giving your valuable time to see this.</p>
+        <p>Creating this journey was my own way of chasing the sunrise.</p>
+        <p>I hope the rest of your flight path is beautiful.</p>
+      </div>
+      <!-- Confetti/Celebration will render based on showCelebration flag -->
+      <div *ngIf="showCelebration">
+        <p style="font-size: 0.9rem; color: #94a3b8;">(Enjoy the moment! ✨)</p>
+      </div>
+    </div>
+
+  </div>
+</div>

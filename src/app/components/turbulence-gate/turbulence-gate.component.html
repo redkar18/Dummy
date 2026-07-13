@@ -1,0 +1,205 @@
+<div class="identity-clearance-container">
+
+  <!-- ========================= -->
+  <!-- IDENTITY CLEARANCE CARD -->
+  <!-- ========================= -->
+
+  <div class="card identity-card"
+       [ngClass]="{
+       'shake-card' : isTurbulent && wrongAttempts < 3
+        }"
+        *ngIf="wrongAttempts < 3">
+
+        <!-- HEADER -->
+
+        <div
+            class="passport-header security-header"
+            [ngClass]="{
+                'alarm-header': isTurbulent
+            }">
+
+            <span class="icon">
+
+                {{ isTurbulent ? '🚨' : '🔐' }}
+
+            </span>
+
+            <h3>
+
+                {{
+                isTurbulent
+                ? 'SYSTEM MALFUNCTION : SEVERE TURBULENCE'
+                : ' IDENTITY CLEARANCE'
+                }}
+
+            </h3>
+
+        </div>
+
+        <!-- BODY -->
+
+        <div class="card-body">
+
+            <h2>
+
+                Confirm Crew Credentials
+
+            </h2>
+
+            <div class="gate-container">
+             
+              <p class="gate-instruction">
+                Flight path locked. Access is reserved for a single, unique soul.
+                <span class="highlight-date">Verify your arrival date</span> to decrypt the connection.
+              </p>
+            </div>
+
+            <div class="birthday-form">
+
+                <!-- DATE + MONTH -->
+
+                <div class="form-row">
+
+                    <input
+                        type="number"
+                        class="styled-input date-input"
+                        placeholder="DD"
+                        min="1"
+                        max="31"
+                        [(ngModel)]="birthDay">
+
+                    <select
+                        class="styled-input select-input"
+                        [(ngModel)]="birthMonth">
+
+                        <option value="">Month</option>
+
+                        <option>January</option>
+                        <option>February</option>
+                        <option>March</option>
+                        <option>April</option>
+                        <option>May</option>
+                        <option>June</option>
+                        <option>July</option>
+                        <option>August</option>
+                        <option>September</option>
+                        <option>October</option>
+                        <option>November</option>
+                        <option>December</option>
+
+                    </select>
+
+                </div>
+
+                <!-- WARNING STRIP -->
+
+                <div class="hazard-strip" *ngIf="isTurbulent && wrongAttempts < 3">
+                  <div class="warning-text">
+                    ⚠️ CRITICAL TURBULENCE: ATTEMPT {{ wrongAttempts }} OF 3 ⚠️
+                  </div>
+                  <p class="try-again-text">
+                    Please re-enter the correct credentials to stabilize the flight path.
+                  </p>
+                </div>
+
+                <!-- ERROR -->
+
+                <div
+                    class="alarm-text"
+                    *ngIf="showBirthdayError">
+
+                    ❌ Access Denied!
+
+                    Nice try, but the radar knows the real
+                    Crew Member.
+
+                    You're attempting to decrypt
+                    protected identity files using an
+                    invalid birthday.
+
+                    Please enter the correct credentials.
+
+                </div>
+
+                <!-- BUTTON -->
+
+                <button
+                    class="btn check-btn"
+                    [ngClass]="{
+                        'alarm-btn': isTurbulent
+                    }"
+                    (click)="verifyBirthday()">
+
+                    {{
+
+                    isTurbulent
+
+                    ? 'RE-CALIBRATE CONTROLS ⚡'
+
+                    : 'VERIFY 🔍'
+
+                    }}
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+  <!-- ========================= -->
+  <!-- CRASH SCREEN -->
+  <!-- ========================= -->
+
+  <div class="card crash-card"
+       *ngIf="wrongAttempts >= 3">
+
+    <div class="falling-plane">
+
+      🛩️💥
+
+    </div>
+
+    <h2 class="crash-title">
+
+      MAYDAY!
+
+      MAYDAY!
+
+      ENGINE FAILURE!
+
+    </h2>
+
+    <p class="crash-text">
+
+      The radar overload crashed the aircraft systems.
+
+      Three invalid identity attempts have locked
+      the cockpit security protocols.
+
+    </p>
+
+    <div class="black-box-log">
+
+      ⚠️ BLACK BOX LOG
+
+      <br><br>
+
+      Unauthorized identity verification detected.
+
+      Aircraft security has initiated an emergency
+      lockdown to protect Crew Member records.
+
+    </div>
+
+    <button class="btn crash-reset-btn"
+            (click)="resetBirthdayAttempts()">
+
+      EJECT & TRY AGAIN 🪂
+
+    </button>
+
+  </div>
+
+</div>
